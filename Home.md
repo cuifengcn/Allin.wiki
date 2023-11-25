@@ -1,1 +1,1 @@
-Welcome to the allin-browser wiki!
+欢迎来到 Allin浏览器 wiki 页面!
